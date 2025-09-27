@@ -1,0 +1,12 @@
+{
+  "enabledMcpjsonServers": [
+    "MCP_DOCKER",
+    "shadcn-ui"
+  ],
+  "permissions": {
+    "allow": [
+      "Bash(git add:*)",
+      "Bash(git commit:*)"
+    ]
+  }
+}
